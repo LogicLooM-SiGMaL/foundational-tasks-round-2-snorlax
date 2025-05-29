@@ -22,6 +22,7 @@ SELECT start_location, end_location, distance_km FROM routes ORDER BY distance_k
 Activity 6:
 
 SELECT rank, COUNT(*) AS num_pirates FROM crew GROUP BY rank;
+Answer:
 Captain   1
 First Mate  1
 Pirate 3
