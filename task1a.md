@@ -28,5 +28,16 @@ In Scores-1 ---> 40722
 
 In all files(i.e. Scores-1, Scores-2, Scores-3)----> 95159
 
+code:
+
+xlsx2csv myfirsttask.xlsx . -a
+grep -i "Tamil Nadu" Centres.csv | cut -d',' -f1 > tn_codes.txt
+while read code; do   grep "$code" Scores-*.csv; done < tn_codes.txt | sort | uniq > tn_unique_matches.csv
+wc -l tn_unique_matches.csv
+
+for Just counting Scores-1:
+
+while read code; do   grep "$code" Scores-1.csv; done < tn_codes.txt | wc -l
+
 
 
